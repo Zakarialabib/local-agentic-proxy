@@ -1,28 +1,55 @@
-.next/
-out/
+# Dependencies and build output
 node_modules/
-
 frontend-vite/node_modules/
 frontend-vite/dist/
 frontend-vite/.vite/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+*.egg-info/
 
-/proxy-bridge-python/cli/results/data
+# Python runtime and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
 
+# Logs and runtime data
+*.log
+*.db
+*.sqlite
+*.sqlite3
+db/
+dev.db
+proxy-bridge.log
+
+# Environment files (keep the example, ignore real values)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE / editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Tool / assistant state
+.trae/
+.continue/
 .opencode/
 .oepncode/
-.trae/
+.kilocode/
+.kilo/
 
-.env
-.env.*
-
-*.log
-server.log
-
-*.pyc
-__pycache__/
-
-*.db
-db/
-prisma/dev.db
-dev.db
-*.txt
+# Backup / scratch files
+*.bak
+*.orig
+*.tmp
+*.temp

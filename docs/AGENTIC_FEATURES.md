@@ -1,6 +1,6 @@
 # Agentic Superpowers: Implementation Status & Architecture
 
-This document serves as the **Source of Truth** for the advanced agentic capabilities implemented within the Proxy Bridge. While the `docs/superpowers/plans` folder contains historical roadmaps, the features documented here are currently active in the `src` codebase.
+This document serves as the **Source of Truth** for the advanced agentic capabilities implemented within the Proxy Bridge. The features documented here are currently active in the backend codebase.
 
 ---
 

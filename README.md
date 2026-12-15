@@ -80,16 +80,14 @@ Do not assume these advanced paths are production-ready. Start with the bridge a
 Open LM Studio, start the local server on port `1234`, and load a model.
 
 ### 2. Configure the backend
-Create a `.env` file in `proxy-bridge-python/`:
+Copy the example file and adjust the values:
 
 ```bash
-LMSTUDIO_BASE_URL=http://localhost:1234
-BRIDGE_HOST=0.0.0.0
-BRIDGE_PORT=3001
-DATABASE_URL=sqlite+aiosqlite:///./dev.db
+cd proxy-bridge-python
+cp .env.example .env
 ```
 
-Adjust the database path to suit your setup.
+The defaults point to a local LM Studio on port `1234` and a SQLite database. Edit `.env` for your LM Studio/vLLM URL, bridge bind address/port, and database path.
 
 ### 3. Start the backend
 Recommended interactive mode:
@@ -180,6 +178,7 @@ The full reference is in [`docs/api_reference.md`](docs/api_reference.md). Key e
 - [`docs/scenario_presets.md`](docs/scenario_presets.md) — scenario templates.
 - [`docs/performance_tuning.md`](docs/performance_tuning.md) — optimization notes.
 - [`docs/testing_guide.md`](docs/testing_guide.md) — testing suite.
+- [`docs/vllm_orchestration_guide.md`](docs/vllm_orchestration_guide.md) — advanced vLLM serving and swarm setup.
 
 ## Project structure
 
